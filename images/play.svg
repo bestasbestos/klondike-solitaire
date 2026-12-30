@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="84" viewBox="0 0 320 84" role="img" aria-label="Play the game">
+  <rect x="2" y="6" width="316" height="76" rx="16" fill="#083325"/>
+  <rect x="2" y="2" width="316" height="74" rx="16" fill="#ffd53d" stroke="#083325" stroke-width="3"/>
+  <path d="M34 21v36l30-18z" fill="#083325" stroke="#083325" stroke-width="5" stroke-linejoin="round"/>
+  <text x="84" y="49" font-family="Verdana, 'DejaVu Sans', sans-serif" font-size="27" font-weight="700" fill="#083325" textLength="208" lengthAdjust="spacingAndGlyphs">Play the game</text>
+</svg>
